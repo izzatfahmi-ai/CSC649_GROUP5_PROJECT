@@ -12,19 +12,33 @@
 
 ## 3. System Flow Diagram
 
-```mermaid
-flowchart TD
-    A[User Enters Query in Streamlit UI] --> B{Is Input Valid / Non-Empty?}
-    B -- No --> C[Display Input Warning]
-    B -- Yes --> D[Check Medical / Injury Safety Guardrail]
-    D -- Injury Query --> E[Return Safe Medical Disclaimer]
-    D -- Safe Query --> F[TF-IDF Retriever searches data/Volleyball_kb.csv]
-    F --> G[Select Top-K Q&A Matches via Cosine Similarity]
-    G --> H[Build Prompt: System Guardrails + Retrieved Context + Chat History + Query]
-    H --> I[Call Google Gemini API: gemini-2.5-flash]
-    I --> J{Is Query Within Volleyball Domain?}
-    J -- Yes --> K[Generate Grounded Volleyball Answer]
-    J -- No --> L[Generate Polite Domain Refusal]
-    K --> M[Render Response in Streamlit Chat UI]
-    L --> M
-    E --> M
+    [User Enters Query in Streamlit UI]
+                    │
+                    ▼
+       {Is Input Valid / Non-Empty?} ── No ──▶ [Display Input Warning]
+                    │ Yes
+                    ▼
+    {Medical / Injury Safety Check?} ── Yes ──▶ [Return Safe Medical Disclaimer]
+                    │ No
+                    ▼
+    [TF-IDF Retriever searches data/Volleyball_kb.csv]
+                    │
+                    ▼
+    [Select Top-K Q&A Matches via Cosine Similarity]
+                    │
+                    ▼
+    [Build Prompt: Guardrails + Retrieved Context + History + Query]
+                    │
+                    ▼
+    [Call Google Gemini API: gemini-2.5-flash]
+                    │
+                    ▼
+      {Within Volleyball Domain?} ── No ──▶ [Generate Polite Domain Refusal]
+                    │ Yes
+                    ▼
+    [Generate Grounded Volleyball Answer & Render in Streamlit UI]
+
+## 4. Model & Retrieval Configuration
+- **LLM Model:** `gemini-2.5-flash` (via `google-genai` SDK)
+- **Retriever:** `TfidfVectorizer(stop_words="english")` + Cosine Similarity over `data/Volleyball_kb.csv`
+- **Guardrail Policy:** Strictly restricted to volleyball rules, court dimensions, scoring, rotations, positions, fouls, and tactics; declines non-volleyball queries and provides a safety disclaimer for medical/injury questions.
