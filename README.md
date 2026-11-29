@@ -96,4 +96,4 @@ Covers general volleyball rules, drills, and concepts—not official referee rul
 - **Development Workflow:** Generative AI tools were used during development to assist with code structuring, debugging Streamlit state management, drafting unit tests (`tests/test_bot.py`), and formatting documentation (`docs/architecture.md` and `README.md`). All generated code and dataset entries were manually reviewed, tested, and verified by Group 5 members.
 
 # Demo Video
-- **Presentation & Live Demo Link:** `[Paste YouTube / Google Drive Link Here]`
+- ** Demo Link:** `https://drive.google.com/drive/folders/1mS1VksBxSASKc5fSdlmzaTayfxiNIDla`
