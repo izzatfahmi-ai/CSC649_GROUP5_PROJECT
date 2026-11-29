@@ -1,6 +1,6 @@
 # Volleyball Knowledge Base — Data Source Note
 
-**Dataset File:** `data/volleyball_kb.csv` (60 Q&A entries)  
+**Dataset File:** `data/volleyball_cd.csv` (60 Q&A entries)  
 **Project:** VolleyBot
 
 ## Where the Data Came From
