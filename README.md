@@ -18,7 +18,7 @@ Sports & Recreation — Volleyball (rules, rotations, positions, basic tactics, 
     CSC649_GROUP5_PROJECT/
     ├── app/
     │   ├── main.py                              # Primary Streamlit chat UI connected to src/
-    │   └── app_ui.py                            # Sidebar scope & context expander layout
+    │   
     ├── data/
     │   ├── Volleyball_kb.csv                    # Custom curated volleyball Q&A dataset
     │   └── Volleyball_Knowledge_Base_Source.md  # FIVB/USAV rulebook reference notes
