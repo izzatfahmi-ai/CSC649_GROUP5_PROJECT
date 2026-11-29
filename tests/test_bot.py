@@ -10,8 +10,8 @@ from src.chatbot import get_answer
 
 def test_dataset_exists_and_valid():
     """Verify the custom volleyball dataset exists and has required columns."""
-    dataset_path = os.path.join("data", "Volleyball_cd.csv")
-    assert os.path.exists(dataset_path), "Dataset file data/Volleyball_cd.csv is missing!"
+    dataset_path = os.path.join("data", "Volleyball_kb.csv")
+    assert os.path.exists(dataset_path), "Dataset file data/Volleyball_kb.csv is missing!"
 
     df = pd.read_csv(dataset_path)
     assert not df.empty, "Dataset CSV must not be empty."
