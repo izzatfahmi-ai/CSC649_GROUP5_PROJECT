@@ -1,5 +1,5 @@
 # Title
-VolleyBott
+VolleyBot
 
 # Domain
 Sports & Recreation — Volleyball (rules, rotations, positions, basic tactics, drills, and court etiquette)
