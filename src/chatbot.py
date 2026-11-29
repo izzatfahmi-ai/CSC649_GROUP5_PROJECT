@@ -13,7 +13,7 @@ load_dotenv()
 
 # ---------- Settings ----------
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_PATH = os.path.join(BASE_DIR, "..", "data", "volleyball_kb.csv")
+DATA_PATH = os.path.join(BASE_DIR, "..", "data", "Volleyball_cd.csv")
 MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 TOP_K = 3  # how many Q&A pairs we send as context
 
