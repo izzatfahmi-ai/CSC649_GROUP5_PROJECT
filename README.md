@@ -54,7 +54,7 @@ Sports & Recreation — Volleyball (rules, rotations, positions, basic tactics, 
 
 5. **Run automated verification tests:**
 
-       python tests/test_bot.py
+       export GEMINI_API_KEY="YOUR_GEMINI_API_KEY_HERE" python tests/test_bot.py
 
 # Architecture
 VolleyBott uses a modular Retrieval-Augmented Generation (RAG) pipeline separated across `app/`, `src/`, `data/`, `tests/`, and `docs/` (full diagram available in `docs/architecture.md`):
