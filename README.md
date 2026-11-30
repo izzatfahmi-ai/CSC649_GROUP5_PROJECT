@@ -46,7 +46,7 @@ Sports & Recreation — Volleyball (rules, rotations, positions, basic tactics, 
 3. **Configure your Gemini API key:**
    Copy `.env.example` to `.env` and add your Google Gemini API key:
 
-       GEMINI_API_KEY=your_google_gemini_api_key_here
+       export GEMINI_API_KEY="YOUR_GEMINI_API_KEY_HERE" && python -m streamlit run app/main.py
 
 4. **Launch the Streamlit web application:**
 
